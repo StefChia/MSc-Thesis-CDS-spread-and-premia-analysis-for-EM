@@ -2,7 +2,7 @@ RECAP EMERGING MARKET CDS
 
 
 DATA:
-1) from REUTERS (VAUDO) 1-5-10 years CDS MID of Mexico, Turkey, Korea (daily term structure & cross-sectional) --> 2015-2025
+1) from REUTERS 1-5-10 years CDS MID of Mexico, Turkey, Korea (daily term structure & cross-sectional) --> 2015-2025
 2) 5-years CDS data 2005-2015 for many countries + many other information/classification
 
 
